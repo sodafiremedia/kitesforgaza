@@ -1,7 +1,7 @@
 ---
 layouts: post
 title: "Kite Project Beginnings"
-date: 2025-06-22 08:00:23 -0600
+date: 2025-06-22 08:00:23 -0700
 categories: process
 excerpt: "How did the kite project begin?"
 ---

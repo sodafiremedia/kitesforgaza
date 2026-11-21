@@ -1,7 +1,7 @@
 ---
 layouts: post
 title: "Purge Palantir from Gaza to New Mexico"
-date: 2026-07-04 23:15:19 -0600
+date: 2026-07-04 23:15:19 -0700
 categories: campaigns
 excerpt: "Learn about the Purge Palantir from Gaza to New Mexico Campaign and sign the petition."
 ---

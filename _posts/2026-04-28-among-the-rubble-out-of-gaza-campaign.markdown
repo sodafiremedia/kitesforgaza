@@ -1,7 +1,7 @@
 ---
 layouts: post
 title: "Among The Rubble Collective - Gaza City Evacuation Campaign"
-date: 2026-04-28 12:51:09 -0600
+date: 2026-04-28 12:51:09 -0700
 categories: among_the_rubble
 excerpt: "We honor the innocent but never forget to support those living at the same time."
 

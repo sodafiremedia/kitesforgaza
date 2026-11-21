@@ -1,7 +1,7 @@
 ---
 layouts: post
 title: "Artist Residency at the Albuquerque Peace and Justice Center"
-date: 2026-10-29 09:03:00 -0600
+date: 2026-10-29 09:03:00 -0700
 categories: process
 excerpt: "The community stands strong for Palestine"
 ---

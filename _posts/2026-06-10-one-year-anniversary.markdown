@@ -1,7 +1,7 @@
 ---
 layouts: post
 title: "The Kite Project's One Year Anniversary"
-date: 2026-06-10 11:05:13 -0600
+date: 2026-06-10 11:05:13 -0700
 categories: process
 excerpt: "A year into the project, what have we accomplished?"
 ---
