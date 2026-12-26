@@ -15,8 +15,14 @@ nav:
     url: /among-the-rubble
   - title: news
     url: /news
-  - title: upcoming events
-    url: /events
+  - title: events
+    subnav:
+      - title: upcoming
+        url: /upcoming-events
+      - title: previous
+        url: /previous-events
+      - title: installations
+        url: /installations
   - title: resources
     url: /resources
         

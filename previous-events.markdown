@@ -1,23 +1,11 @@
 ---
 layouts: page
-title: Events
-permalink: /events/
+title: Previous Events
+permalink: /previous-events
 ---
 
-# Ongoing
-
-## Tuesdays and Fridays 10am-noon
-### NOTE: Instead of having a morning kite folding session on Friday, November 27, we will be hosting <a href='/process/2026/11/20/kitesgiving.html' style='color: black;'>Kitesgiving!</a> 1-4pm. 
-[![Albuquerque Center for Peace and Justice](/assets/img/PNJ-announcement-insta.jpg)](/process/2026/10/29/artist-residency-peace-and-justice-albuquerque.html){:target="_blank"}
-
-# Upcoming Special Events
-
+## Friday, November 27 1-3pm
 [![flyer regarding Kitesgiving event](/assets/img/Kitesgiving.png)](https://www.instagram.com/p/Df42T2IR8yM){:target="_blank"}
-
-#### Interested to attend and/or help with upcoming events? Email [info@abqkitesforgaza.art](mailto:info@abqkitesforgaza.art)
-<br>
-
-# Previous
 
 ## Friday, November 6 6-8pm
 [![Muslims in S.T.E.A.M.](./assets/img/Muslims-in-S.T.E.A.M-Explora.png)](https://www.instagram.com/p/Der5wg4ICW0){:target="_blank"}

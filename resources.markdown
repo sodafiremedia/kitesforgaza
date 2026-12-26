@@ -1,7 +1,7 @@
 ---
 layouts: page
 title: Resources
-permalink: /resources/
+permalink: /resources
 ---
 
 # Local Groups
