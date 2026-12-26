@@ -1,8 +1,13 @@
 ---
 layouts: page
 title: News
-permalink: /news/
+permalink: /news
 ---
+
+### New Mexico Daily Lobo PHOTO STORY
+###### Leila Chapa, December 4, 2026
+<br>
+[![New Mexico Daily Lobo](./assets/img/news/kitesgiving_Daily-Lobo-photo-story.jpg)](https://www.dailylobo.com/gallery/photo-story-kitesgiving-celebrates-community-with-potluck-kite-making-to-honor-palestinian-children){:target="_blank"}
 
 ### 505omatic
 ###### Austin Fisher, July 10, 2026
