@@ -18,7 +18,7 @@ CKPG raises funds for families via the [Among the Rubble Collective](https://www
 
 Currently, CKPG has engaged community members and local organizations in Albuquerque and Santa Fe resulting in hundreds of people folding over 3,000 kites. CKPG has been featured in the <a href='/news'>Santa Fe New Mexican, 505omatic, and the New Mexico Daily Lobo</a>. 
 
-The genocide has completely decimated Gaza’s infrastructure. Therefore, CKPG engages public institutions to display the kites. The kites have been displayed at the First Unitarian Church in Albuquerque, El Museo Cultural de Santa Fe, and we are now honored to be a part of the Día de los Muertos exhibit at the Guiterrez-Hubble House. 
+The genocide has completely decimated Gaza’s infrastructure. Therefore, CKPG engages public institutions to display the kites. The kites have been displayed at the First Unitarian Church in Albuquerque, El Museo Cultural de Santa Fe, and we are now honored to be a part of the Día de los Muertos exhibit at the Gutiérrez-Hubble-Hubble House. 
 
 Visit the <a href='/events'>events page</a> for a listing of upcoming kite folding events. You can also contact [info@abqkitesforgaza.art](mailto:info@abqkitesforgaza.art) to schedule an event for your organization, school, faith-based institution, or for your friends and family members. We ask for a pledge of any amount to Among the Rubble Collective for each kite created. You can donate by visiting <a href='/among-the-rubble'>https://abqkitesforgaza.art/among-the-rubble</a>. If you are unable to donate, we ask that you share the link.
 

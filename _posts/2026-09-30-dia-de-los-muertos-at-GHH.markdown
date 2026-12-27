@@ -1,6 +1,6 @@
 ---
 layouts: post
-title: "Día de los Muertos exhibit at the Guiterrez-Hubble House"
+title: "Día de los Muertos exhibit at the Gutiérrez-Hubble House"
 date: 2026-09-30 23:15:19 -0700
 categories: installations
 excerpt: "About 250 kites on display in collaboration with American Friends Service Committee and ARC"
