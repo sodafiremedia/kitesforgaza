@@ -35,11 +35,11 @@ Close to 2,000 kites were displayed at El Museo Cultural de Santa Fe. <a href='h
 
 We were extremely honored to be part of the historic Guitérrez-Hubble House's annual Día de los Muertos exhibition in collaboration with the <a href='https://afsc.org/programs/new-mexico-people-land'>American Friends Service Committee New Mexico</a>. We displayed about 250 kites and over 3,000 people visited the exhibition.
 
-![Gutierrez-Hubble House](./assets/img/2026-installs/Guiterrez-Hubble-House/GHHDDLM_20261107_203430552.jpg)
-![Gutierrez-Hubble House](./assets/img/2026-installs/Guiterrez-Hubble-House/GHHDDLM_20261107_203820568.jpg)
-![Gutierrez-Hubble House](./assets/img/2026-installs/Guiterrez-Hubble-House/GHHDDLM_20261107_204224998.jpg)
-![Gutierrez-Hubble House](./assets/img/2026-installs/Guiterrez-Hubble-House/GHHDDLM_20261107_203430552.jpg)
-![Gutierrez-Hubble House](./assets/img/2026-installs/Guiterrez-Hubble-House/GHHDDLM_20261107_204600956.jpg)
+![Gutierrez-Hubble House](./assets/img/2026-installs/Gutierrez-Hubble-House/GHHDDLM_20261107_203430552.jpg)
+![Gutierrez-Hubble House](./assets/img/2026-installs/Gutierrez-Hubble-House/GHHDDLM_20261107_203820568.jpg)
+![Gutierrez-Hubble House](./assets/img/2026-installs/Gutierrez-Hubble-House/GHHDDLM_20261107_204224998.jpg)
+![Gutierrez-Hubble House](./assets/img/2026-installs/Gutierrez-Hubble-House/GHHDDLM_20261107_203430552.jpg)
+![Gutierrez-Hubble House](./assets/img/2026-installs/Gutierrez-Hubble-House/GHHDDLM_20261107_204600956.jpg)
 <br>
 # Soft Corners Studio Center
 ## December 2026-March 2027
